@@ -85,6 +85,11 @@ $spacing-xxl: 40rpx;
 
 /* 覆盖 uView 主色调 - 必需变量 */
 $u-primary: #4080FF;
+$u-success: #52C41A;
+$u-warning: #FF8D1A;
+$u-error: #FF4D4F;
+
+$u-info: #909399;
 $u-type-primary: #4080FF;
 $u-type-primary-light: #66A6FF;
 $u-type-primary-dark: #2D6ED9;
@@ -174,4 +179,55 @@ $u-input-border-color: #E4E7ED;
 @mixin flex-row() {
   display: flex;
   flex-direction: row;
+}
+
+/* ==================== 
+   uView Plus 完整主题变量 (必需引入)
+==================== */
+
+// 基础颜色变量
+$u-main-color: #303133;
+$u-content-color: #606266;
+$u-tips-color: #909399;
+$u-light-color: #c0c4cc;
+$u-border-color: #E4E7ED;
+$u-bg-color: #f3f4f6;
+$u-disabled-color: #c8c9cc;
+
+// 主题色 - 主色
+$u-primary: #4080FF;
+$u-primary-dark: #2D6ED9;
+$u-primary-disabled: #9acafc;
+$u-primary-light: #E6F7FF;
+
+// 主题色 - 警告
+$u-warning: #FF8D1A;
+$u-warning-dark: #E67D0F;
+$u-warning-disabled: #f9d39b;
+$u-warning-light: #FFF7E6;
+
+// 主题色 - 成功
+$u-success: #52C41A;
+$u-success-dark: #389E0D;
+$u-success-disabled: #a9e08f;
+$u-success-light: #F6FFED;
+
+// 主题色 - 错误
+$u-error: #FF4D4F;
+$u-error-dark: #E63537;
+$u-error-disabled: #f7b2b2;
+$u-error-light: #FFF2F0;
+
+// 主题色 - 信息
+$u-info: #909399;
+$u-info-dark: #767a82;
+$u-info-disabled: #c4c6c9;
+$u-info-light: #F5F5F5;
+
+// uView Plus Flex mixin
+@mixin flex($direction: row) {
+  /* #ifndef APP-NVUE */
+  display: flex;
+  /* #endif */
+  flex-direction: $direction;
 }
