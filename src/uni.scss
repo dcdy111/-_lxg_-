@@ -1,0 +1,177 @@
+/**
+ * 校起点 - uView UI 主题变量
+ * Visual DNA: #4080FF 活力蓝主色调
+ */
+
+/* ==================== 
+   颜色变量 
+==================== */
+
+/* 主品牌色 */
+$main-color: #4080FF;
+$primary-light: #66A6FF;
+$primary-dark: #2D6ED9;
+
+/* 强调色 */
+$accent-color: #FF4D4F;
+$accent-light: #FF7B7D;
+$accent-dark: #E63537;
+
+/* 进行中/热门 */
+$warning-color: #FF8D1A;
+$warning-light: #FFA347;
+$warning-dark: #E67D0F;
+
+/* 已完成/成功 */
+$success-color: #52C41A;
+$success-light: #73D13D;
+$success-dark: #389E0D;
+
+/* 文字颜色 */
+$text-primary: #303133;
+$text-secondary: #606266;
+$text-tertiary: #909399;
+$text-placeholder: #C0C4CC;
+
+/* 背景颜色 */
+$bg-primary: #FFFFFF;
+$bg-secondary: #F5F6F8;  // 页面背景
+$bg-light-blue: #E6F7FF;
+
+/* 边框颜色 */
+$border-color: #E4E7ED;
+
+/* ==================== 
+   字体大小 
+==================== */
+$font-size-xs: 24rpx;
+$font-size-sm: 26rpx;
+$font-size-base: 28rpx;
+$font-size-md: 30rpx;
+$font-size-lg: 34rpx;
+$font-size-xl: 36rpx;
+$font-size-price: 36rpx;
+
+/* ==================== 
+   圆角 
+==================== */
+$border-radius-sm: 10rpx;
+$border-radius-base: 16rpx;
+$border-radius-md: 20rpx;  // 标准卡片
+$border-radius-pill: 9999rpx;
+$border-radius-circle: 50%;
+
+/* ==================== 
+   阴影 
+==================== */
+$box-shadow-sm: 0 2rpx 12rpx rgba(0, 0, 0, 0.03);
+$box-shadow-base: 0 4rpx 16rpx rgba(0, 0, 0, 0.05);
+$box-shadow-primary: 0 4rpx 16rpx rgba(64, 128, 255, 0.25);
+
+/* ==================== 
+   间距 
+==================== */
+$spacing-xs: 8rpx;
+$spacing-sm: 12rpx;
+$spacing-base: 16rpx;
+$spacing-md: 20rpx;
+$spacing-lg: 24rpx;
+$spacing-xl: 30rpx;
+$spacing-xxl: 40rpx;
+
+/* ==================== 
+   uView UI 完整主题覆盖 
+==================== */
+
+/* 覆盖 uView 主色调 - 必需变量 */
+$u-primary: #4080FF;
+$u-type-primary: #4080FF;
+$u-type-primary-light: #66A6FF;
+$u-type-primary-dark: #2D6ED9;
+
+/* 覆盖 uView 成功色 */
+$u-type-success: #52C41A;
+$u-type-success-light: #73D13D;
+$u-type-success-dark: #389E0D;
+
+/* 覆盖 uView 警告色 */
+$u-type-warning: #FF8D1A;
+$u-type-warning-light: #FFA347;
+$u-type-warning-dark: #E67D0F;
+
+/* 覆盖 uView 错误色 */
+$u-type-error: #FF4D4F;
+$u-type-error-light: #FF7B7D;
+$u-type-error-dark: #E63537;
+
+/* 覆盖 uView 背景色 */
+$u-bg-color: #F5F6F8;
+$u-bg-color-grey: #F5F6F8;
+
+/* 覆盖 uView 圆角 */
+$u-border-radius: 20rpx;
+$u-border-radius-circle: 50%;
+
+/* 覆盖 uView 文字颜色 */
+$u-text-color: #303133;
+$u-text-color-grey: #909399;
+$u-text-color-placeholder: #C0C4CC;
+$u-text-color-title: #303133;
+$u-text-color-price: #FF4D4F;
+
+/* 覆盖 uView 边框颜色 */
+$u-border-color: #E4E7ED;
+
+/* uView 完整变量集 - 必需 */
+$u-content-color: #606266;
+$u-main-color: #303133;
+$u-tips-color: #909399;
+$u-light-color: #C0C4CC;
+$u-border-color: #E4E7ED;
+
+/* Badge 变量 - 必需 */
+$u-badge-primary: #4080FF;
+$u-badge-success: #52C41A;
+$u-badge-warning: #FF8D1A;
+$u-badge-error: #FF4D4F;
+
+/* Button 变量 - 必需 */
+$u-btn-primary: #4080FF;
+$u-btn-primary-light: #66A6FF;
+$u-btn-primary-dark: #2D6ED9;
+
+/* Input 变量 - 必需 */
+$u-input-placeholder-color: #C0C4CC;
+$u-input-border-color: #E4E7ED;
+
+/* ==================== 
+   uView Plus Mixins (必需)
+==================== */
+
+// Flex 布局 mixin
+@mixin flex($direction: row, $justify: flex-start, $align: stretch, $wrap: nowrap) {
+  display: flex;
+  flex-direction: $direction;
+  justify-content: $justify;
+  align-items: $align;
+  flex-wrap: $wrap;
+}
+
+// Flex 居中 mixin
+@mixin flex-center() {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+// Flex 列方向 mixin
+@mixin flex-col() {
+  display: flex;
+  flex-direction: column;
+}
+
+// Flex 行方向 mixin  
+@mixin flex-row() {
+  display: flex;
+  flex-direction: row;
+}

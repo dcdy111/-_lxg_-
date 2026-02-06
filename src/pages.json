@@ -1,0 +1,232 @@
+{
+	"pages": [
+		// Tab 1: 首页
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "校起点",
+				"enablePullDownRefresh": false
+			}
+		},
+		// Tab 2: 订单/跑腿
+		{
+			"path": "pages/order/order",
+			"style": {
+				"navigationBarTitleText": "跑腿",
+				"enablePullDownRefresh": false
+			}
+		},
+		// Tab 3: 通知
+		{
+			"path": "pages/notice/notice",
+			"style": {
+				"navigationBarTitleText": "通知",
+				"enablePullDownRefresh": false
+			}
+		},
+		// Tab 4: 个人中心
+		{
+			"path": "pages/profile/profile",
+			"style": {
+				"navigationBarTitleText": "个人中心",
+				"enablePullDownRefresh": false
+			}
+		},
+		// 二级页面 - 核心业务
+		{
+			"path": "pages/order/hall/hall",
+			"style": {
+				"navigationBarTitleText": "任务大厅",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/market/market",
+			"style": {
+				"navigationBarTitleText": "二手市场",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/message/chat/chat",
+			"style": {
+				"navigationBarTitleText": "聊天",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/profile/edit/edit",
+			"style": {
+				"navigationBarTitleText": "个人资料",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/apply/apply",
+			"style": {
+				"navigationBarTitleText": "申请接单员",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/order/my-orders/my-orders",
+			"style": {
+				"navigationBarTitleText": "订单明细",
+				"enablePullDownRefresh": true
+			}
+		},
+		// 新增页面 - 三大核心服务
+		{
+			"path": "pages/order/express/express",
+			"style": {
+				"navigationBarTitleText": "快递代取",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/order/takeout/takeout",
+			"style": {
+				"navigationBarTitleText": "代拿外卖",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/order/errands/errands",
+			"style": {
+				"navigationBarTitleText": "万能代办",
+				"enablePullDownRefresh": false
+			}
+		},
+		// 新增页面 - 其他功能页面
+		{
+			"path": "pages/address/address",
+			"style": {
+				"navigationBarTitleText": "地址管理",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/withdraw/withdraw",
+			"style": {
+				"navigationBarTitleText": "提现",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/favorite/favorite",
+			"style": {
+				"navigationBarTitleText": "我的收藏",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/feedback/feedback",
+			"style": {
+				"navigationBarTitleText": "意见反馈",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/guide/guide",
+			"style": {
+				"navigationBarTitleText": "新手指南",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/hot/hot",
+			"style": {
+				"navigationBarTitleText": "热门活动",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/official/official",
+			"style": {
+				"navigationBarTitleText": "官方服务",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/photo/photo",
+			"style": {
+				"navigationBarTitleText": "证件照",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/print/print",
+			"style": {
+				"navigationBarTitleText": "彩色打印",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/privacy/privacy",
+			"style": {
+				"navigationBarTitleText": "隐私政策",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/schedule/schedule",
+			"style": {
+				"navigationBarTitleText": "课程表",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/service/service",
+			"style": {
+				"navigationBarTitleText": "服务中心",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/shopping/shopping",
+			"style": {
+				"navigationBarTitleText": "购物清单",
+				"enablePullDownRefresh": true
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "校起点",
+		"navigationBarBackgroundColor": "#FFFFFF",
+		"backgroundColor": "#F5F6F8",
+		"backgroundTextStyle": "dark"
+	},
+	"tabBar": {
+		"color": "#909399",
+		"selectedColor": "#4080FF",
+		"backgroundColor": "#FFFFFF",
+		"borderStyle": "black",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"text": "首页",
+				"iconPath": "static/tabbar/home.png",
+				"selectedIconPath": "static/tabbar/home-active.png"
+			},
+			{
+				"pagePath": "pages/order/order",
+				"text": "订单",
+				"iconPath": "static/tabbar/order.png",
+				"selectedIconPath": "static/tabbar/order-active.png"
+			},
+			{
+				"pagePath": "pages/notice/notice",
+				"text": "通知",
+				"iconPath": "static/tabbar/notice.png",
+				"selectedIconPath": "static/tabbar/notice-active.png"
+			},
+			{
+				"pagePath": "pages/profile/profile",
+				"text": "我的",
+				"iconPath": "static/tabbar/profile.png",
+				"selectedIconPath": "static/tabbar/profile-active.png"
+			}
+		]
+	}
+}
